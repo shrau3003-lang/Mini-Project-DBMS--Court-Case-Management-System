@@ -1,0 +1,10 @@
+*.class
+out/
+bin/
+build/
+*.log
+.env
+.env.*
+.DS_Store
+Thumbs.db
+demo/*.mp4
