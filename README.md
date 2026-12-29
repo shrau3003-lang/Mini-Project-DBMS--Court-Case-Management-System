@@ -6,7 +6,7 @@ The Court Case Management System is a DBMS mini project developed to manage cour
 ## Live Demo
 Live Website: https://model-kindred-flow.lovable.app
 
-Video Link: Watch Project Demo
+Video Link: [Watch Project Demo](https://drive.google.com/file/d/1R-p4RPhC3XU6No5PeQwuKxZOvNCOAsS1/view?usp=sharing)
 
 ## Features
 - Manage court details
