@@ -3,6 +3,13 @@
 ## Overview
 The Court Case Management System is a DBMS mini project developed to manage court cases and related information efficiently.
 
+## Live Demo
+Live Website: 
+
+UI Walkthrough Video: Watch UI Demo
+
+Video Link: Watch Project Demo
+
 ## Features
 - Manage court details
 - Manage judges
